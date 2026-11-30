@@ -1,6 +1,6 @@
 payload_digest_version=1
 target=codex
-.agents/skills/shipmates-auto-trunk/SKILL.md e0928ee723dc905fcadcf6da1a0541cb1740abd75a29a81b66607910a97b96d5
+.agents/skills/shipmates-auto-trunk/SKILL.md 3105ff7aa8d74321579ef6163485bed7579528628f04c7e64614832d8a15c4b1
 .agents/skills/shipmates-consolidate-issues/SKILL.md 938674e691b5a2e5b09de3ca721adb291c8c31cfc5d91f97a4fc34a4b8c99a71
 .agents/skills/shipmates-deslop/SKILL.md 7abaf2224d527be97e8be60a811231775c906ebcf48d71132b0a63fab472e56c
 .agents/skills/shipmates-document/SKILL.md 67468b19b7c04ef09572b1d288afd12a565950b24af1efacdcca351984a7997e
